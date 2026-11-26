@@ -1,4 +1,29 @@
 
+- title: "Rethinking Contextualization by Reinterpreting Attention Head Channels"
+  authors:
+    - name: hc
+    - name: hy
+    - name: Zhun Sun
+    - name: ni
+    - name: Benjamin Heinzerling
+    - name: Kentaro Inui
+  venue: In Preparation
+  basic_url: "https://arxiv.org/abs/2509.20997"
+  pages: 36
+  urls:
+    - url: "https://arxiv.org/abs/2609.33851"
+      label: "PDF"
+    - url: "https://arxiv.org/abs/2609.33851"
+      label: "arXiv"
+  abstract: "Contextualization, the core operation of language modeling, transmits information across words to build sentence-specific word representations. Prior works mainly study contextualization, focusing on individual words and attention heads as a growing discrete dictionary, lacking a global view of their general behavior. Therefore, we propose a general principle: Globally, we find and estimate that different words carry different amounts of information, and less-informative words tend to absorb more contextual information. Specifically, these low-information words do not absorb contextual words uniformly, and finer-grained selectivity enables more precise routing to promote information transmission between matched words. Moreover, to find what mechanism causes such processing, we reinterpret attention heads as channels gated by their singular vectors and find that: (1) these singular vectors point to the hidden states of more informative words, allowing such words to write their information to others more strongly to act as information sources, and vice versa; and (2) these singular vectors can be viewed equally as hidden state features, enabling automated interpretation of attention heads beyond prior heuristic head discovery, also embedding heads into a continuous space rather than treating them as discrete, independent dictionary entries."
+  id: "arxiv2"
+  bibtex: |
+    @article{cho2025binary,<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;title={Rethinking Contextualization by Reinterpreting Attention Head Channels},<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;author={Cho, Hakaze and Yang, Haolin and Sun, Zhun and Inoue, Naoya and Heinzerling, Benjamin and Inui, Kentaro},<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;journal={https://arxiv.org/abs/2609.33851},<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;year={2026}<br>
+    }
 
 - title: "Binary Autoencoder for Mechanistic Interpretability of Large Language Models"
   authors:
@@ -24,3 +49,7 @@
       &nbsp;&nbsp;&nbsp;&nbsp;journal={arXiv preprint arXiv:2509.20997},<br>
       &nbsp;&nbsp;&nbsp;&nbsp;year={2025}<br>
     }
+
+
+
+
